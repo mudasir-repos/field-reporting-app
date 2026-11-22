@@ -205,8 +205,11 @@ function CreateReportModal({
       animationType="slide"
       presentationStyle="fullScreen"
       onRequestClose={onClose}
+      onShow={() => {
+        StatusBar.setHidden(false);
+        StatusBar.setBarStyle('dark-content');
+      }}
     >
-      <StatusBar barStyle="dark-content" />
       <SafeAreaView style={styles.safeArea} edges={['top', 'bottom']}>
         <KeyboardAvoidingView
           style={styles.keyboardContainer}
