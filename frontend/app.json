@@ -1,4 +1,12 @@
 {
-  "name": "frontend",
-  "displayName": "frontend"
+  "expo": {
+    "name": "Field Reporting",
+    "slug": "frontend",
+    "displayName": "Field Reporting App",
+    "extra": {
+      "eas": {
+        "projectId": "50a11e8e-1fdd-471f-884a-6cd8befc9f3c"
+      }
+    }
+  }
 }
